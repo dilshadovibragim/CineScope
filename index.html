@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineScope: Discover movies worth watching</title>
+    <meta
+      name="description"
+      content="CineScope is a movie discovery app: browse trending, popular and upcoming films, search and filter by genre and year, and keep a watchlist."
+    />
+    <meta name="theme-color" content="#0b0b0e" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="CineScope: Discover movies worth watching" />
+    <meta property="og:description" content="Browse trending and upcoming films, filter by genre and year, and save a watchlist." />
+    <meta name="twitter:card" content="summary" />
+
+    <!-- Set the saved theme before first paint to avoid a flash of the wrong theme. -->
+    <script>
+      try {
+        var t = localStorage.getItem('cinescope:theme');
+        document.documentElement.dataset.theme = t === 'light' || t === 'dark' ? t : 'dark';
+      } catch (e) {}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://image.tmdb.org" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&family=Inter:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <noscript>CineScope needs JavaScript to run.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

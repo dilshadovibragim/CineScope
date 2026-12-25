@@ -1,0 +1,16 @@
+# dependencies and build output
+node_modules
+dist
+
+# secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# tooling
+.netlify
+.vercel
+.DS_Store
+*.log
+.vscode/*
+!.vscode/extensions.json

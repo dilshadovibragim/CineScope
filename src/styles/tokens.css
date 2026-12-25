@@ -1,0 +1,58 @@
+/* Design tokens. Dark is the default "cinema" look; [data-theme='light'] swaps the colour set only. */
+:root {
+  color-scheme: dark;
+
+  --bg: #0b0b0e;
+  --bg-2: #111116;
+  --surface: #16161c;
+  --surface-2: #1e1e26;
+  --text: #f3efe8; /* warm white */
+  --text-muted: #a8a39b;
+  --border: rgba(243, 239, 232, 0.1);
+  --border-strong: rgba(243, 239, 232, 0.22);
+  --accent: #ff6b6b; /* coral: text, lines, focus */
+  --accent-btn: #c8102e; /* crimson: filled buttons (white text 5.9:1) */
+  --accent-btn-hover: #e01b3a;
+  --on-accent: #ffffff;
+  --gold: #f5c451;
+  --danger: #ff8a80;
+  --overlay: rgba(11, 11, 14, 0.78);
+  --shadow: 0 24px 60px -28px rgba(0, 0, 0, 0.85);
+  --hero-text: #f6f2ea; /* hero sits on dark photo overlays in both themes */
+
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --step-hero: clamp(2.4rem, 1.2rem + 5.2vw, 5.25rem);
+  --step-h1: clamp(2rem, 1.3rem + 3vw, 3.5rem);
+  --step-h2: clamp(1.35rem, 1.1rem + 1vw, 1.9rem);
+  --step-lead: clamp(1rem, 0.95rem + 0.3vw, 1.2rem);
+
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --container: 1360px;
+  --header-h: 4rem;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #faf7f2;
+  --bg-2: #f2ede4;
+  --surface: #ffffff;
+  --surface-2: #f4efe6;
+  --text: #17171c;
+  --text-muted: #5c5a57;
+  --border: rgba(23, 23, 28, 0.12);
+  --border-strong: rgba(23, 23, 28, 0.28);
+  --accent: #b50d28; /* 6.8:1 on cream */
+  --accent-btn: #c8102e;
+  --accent-btn-hover: #a30d26;
+  --gold: #b7791f;
+  --danger: #b42318;
+  --overlay: rgba(250, 247, 242, 0.85);
+  --shadow: 0 22px 50px -26px rgba(40, 30, 20, 0.35);
+}

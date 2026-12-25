@@ -1,0 +1,98 @@
+/* ---------- movies page ---------- */
+.bigsearch {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.bigsearch__icon {
+  position: absolute;
+  left: 1rem;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+.bigsearch input {
+  min-height: 3.4rem;
+  padding: 0.6rem 3rem 0.6rem 3rem;
+  border-radius: 14px;
+  font-size: 1.05rem;
+}
+.bigsearch__clear {
+  position: absolute;
+  right: 0.5rem;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text-muted);
+}
+.bigsearch__clear:hover {
+  background: var(--surface-2);
+  color: var(--text);
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.75rem 1rem;
+}
+.filters .field {
+  flex: 1 1 11rem;
+  max-width: 16rem;
+}
+.filters__clear {
+  align-self: flex-end;
+}
+.filters__note {
+  flex-basis: 100%;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+.results-count {
+  min-height: 1.5rem;
+  margin: 1.25rem 0 1rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+.loadmore {
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+  margin-top: 2.5rem;
+}
+.loadmore__error {
+  color: var(--danger);
+  font-size: 0.9rem;
+}
+
+/* ---------- 404 ---------- */
+.notfound {
+  display: grid;
+  justify-items: center;
+  gap: 0.9rem;
+  padding-block: clamp(3rem, 2rem + 6vw, 7rem);
+  text-align: center;
+}
+.notfound .page__lead {
+  margin-top: 0;
+}
+.reel {
+  width: clamp(6rem, 20vw, 9rem);
+  color: var(--accent);
+  animation: reel-spin 24s linear infinite;
+}
+@keyframes reel-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.notfound__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
